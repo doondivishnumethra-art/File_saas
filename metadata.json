@@ -1,0 +1,5 @@
+{
+  "name": "File Insight AI",
+  "description": "Upload files (PDFs, images, etc.) and ask questions about their content using Gemini AI.",
+  "requestFramePermissions": []
+}
